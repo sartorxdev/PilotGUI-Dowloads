@@ -1,5 +1,5 @@
-// Downloads publicados como assets da GitHub Release v0.3.0.
+// Instaladores publicados como assets da GitHub Release v0.3.1.
 window.PILOTGUI_DOWNLOADS = {
-  windows: "https://github.com/sartorxdev/PilotGUI-Dowloads/releases/download/v0.3.0/pilotgui-windows-0.3.0.exe",
-  mac: "https://github.com/sartorxdev/PilotGUI-Dowloads/releases/download/v0.3.0/pilotgui-mac-0.3.0-arm64.dmg"
+  windows: "https://github.com/sartorxdev/PilotGUI-Dowloads/releases/download/v0.3.1/pilotgui-windows-0.3.1.exe",
+  mac: "https://github.com/sartorxdev/PilotGUI-Dowloads/releases/download/v0.3.1/pilotgui-mac-0.3.1-arm64.dmg"
 };

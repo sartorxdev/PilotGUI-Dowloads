@@ -20,7 +20,7 @@ window.PILOTGUI_DOWNLOADS = {
 };
 
 IMPORTANTE
-- Os links ainda estão vazios; os botões só funcionarão depois de configurá-los.
+- Os botões apontam para os instaladores da GitHub Release v0.3.1.
 - Use URLs diretas dos arquivos, não links para páginas de visualização.
 - Esta página não valida compras nem protege os links por conta própria. Configure o redirecionamento/controle de acesso pela Kiwify ou por um backend antes de distribuir como conteúdo exclusivo.
 - A página é independente do aplicativo desktop PilotGUI.
