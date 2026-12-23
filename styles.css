@@ -1,0 +1,33 @@
+:root{color-scheme:dark;--bg:#111216;--panel:#191b21;--panel-border:#292c34;--text:#f4f7f5;--muted:#9ba39f;--green:#35d07f;--green-dark:#168458}
+*{box-sizing:border-box}
+html{min-width:320px;background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 5%,rgba(53,208,127,.10),transparent 38%),var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif}
+.page-shell{width:min(100% - 40px,900px);margin:0 auto;padding:30px 0 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #25272e}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:"Space Grotesk",sans-serif;font-size:21px;font-weight:700;letter-spacing:-.8px}
+.brand>span>span{color:var(--green)}
+.brand-icon{width:34px;height:34px;object-fit:contain}
+.version{font-size:10px;letter-spacing:1.4px;color:#a1aaa5;border:1px solid #343840;border-radius:99px;padding:7px 10px}
+.hero{text-align:center;padding:68px 0 38px}
+.success-mark{width:43px;height:43px;border:1px solid rgba(53,208,127,.4);background:rgba(53,208,127,.1);color:var(--green);border-radius:50%;display:grid;place-items:center;margin:0 auto 22px}
+.success-mark svg{width:22px;height:22px}
+.eyebrow{font-size:10px;font-weight:700;letter-spacing:2.3px;color:var(--green);margin:0 0 14px}
+h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(36px,6vw,58px);line-height:1.05;letter-spacing:-2.8px;margin:0;font-weight:600}
+h1 span{color:var(--green)}
+.intro{max-width:470px;margin:19px auto 0;color:#a7ada9;font-size:15px;line-height:1.7}
+.downloads{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto}
+.download-card{background:linear-gradient(145deg,#1b1e24,#17191f);border:1px solid var(--panel-border);border-radius:16px;padding:22px;display:flex;flex-direction:column;align-items:flex-start;min-height:205px;transition:border-color .2s,transform .2s}
+.download-card:hover{border-color:rgba(53,208,127,.5);transform:translateY(-2px)}
+.platform-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:#242830;color:#e9eeeb}
+.platform-icon svg{width:23px;height:23px}
+.platform-copy{margin:17px 0 20px}
+.platform-copy h2{font-family:"Space Grotesk",sans-serif;font-size:20px;margin:0 0 5px;letter-spacing:-.5px}
+.platform-copy p{font-size:12px;color:#929b96;margin:0}
+.download-button{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#0d1711;text-decoration:none;font-size:13px;font-weight:700;padding:13px 15px;border-radius:9px;transition:background .2s,transform .2s}
+.download-button:hover{background:#54e092;transform:translateY(-1px)}
+.download-button svg{width:17px;height:17px}
+.download-button.is-unconfigured{opacity:.55;cursor:not-allowed}
+.help-note{display:flex;align-items:center;justify-content:center;gap:9px;color:#7f8983;font-size:11px;margin:23px 0 0}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 10px rgba(53,208,127,.55)}
+footer{display:flex;justify-content:space-between;border-top:1px solid #25272e;margin-top:60px;padding-top:18px;color:#69716c;font-size:10px}
+@media(max-width:620px){.page-shell{width:min(100% - 28px,440px);padding-top:20px}.hero{padding:54px 0 30px}h1{letter-spacing:-1.8px}.intro{font-size:14px}.downloads{grid-template-columns:1fr;gap:12px}.download-card{min-height:0;padding:18px}.platform-copy{margin:13px 0 16px}.help-note{text-align:center;line-height:1.5}footer{margin-top:42px}}
